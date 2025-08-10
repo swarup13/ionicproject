@@ -1,0 +1,62 @@
+ion-card.book-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  ion-img {
+    height: 180px;
+    object-fit: cover;
+    width: 100%;
+  }
+
+  ion-card-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 8px;
+
+    .book-type {
+      font-size: 0.7rem;
+      color: #7a7a7a;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin: 0;
+    }
+
+    p {
+      font-size: 0.85rem;
+      color: #444;
+      margin: 0;
+    }
+
+    ion-button {
+      margin-top: auto;
+    }
+  }
+
+  //hover effect
+  &:hover {
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+  }
+
+
+  ion-button img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    vertical-align: middle;
+  }
+
+
+
+}

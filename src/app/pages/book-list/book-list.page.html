@@ -1,0 +1,43 @@
+<ion-header class="ion-no-border">
+
+  <ion-toolbar>
+    <ion-title class="booklist-title">Book List</ion-title>
+
+
+    <ion-buttons slot="end" style="margin-right: 40px;">
+      <button (click)="logout()">
+        <img src="/assets/imagees/logout.png" alt="Logout" style="width: 34px; height: 34px; " />
+      </button>
+    </ion-buttons>
+  </ion-toolbar>
+
+
+  <ion-toolbar>
+    <ion-searchbar [(ngModel)]="searchText" placeholder="Search by title or author" debounce="300"
+      show-clear-button="focus">
+    </ion-searchbar>
+  </ion-toolbar>
+</ion-header>
+
+
+<ion-content class="ion-padding">
+  <ion-grid>
+    <ion-row>
+      <ion-col size="12" size-sm="6" size-md="4" size-lg="3" *ngFor="let book of filteredBooks()">
+        <ion-card class="book-card">
+          <ion-img [src]="book.image" alt="Book cover"></ion-img>
+          <ion-card-content>
+            <h5 class="book-type">BOOK</h5>
+            <h2>{{ book.title }}</h2>
+            <p><strong>{{ book.author }}</strong></p>
+            <p>{{ book.description }}</p>
+
+            <ion-button expand="block" fill="solid" color="primary" (click)="goToDetails(book.id)">
+              Details
+            </ion-button>
+          </ion-card-content>
+        </ion-card>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+</ion-content>

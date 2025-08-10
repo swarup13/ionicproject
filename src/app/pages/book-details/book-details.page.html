@@ -1,0 +1,28 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/book-list"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Book Details</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <ion-grid class="book-detail-grid">
+    <ion-row class="ion-justify-content-center">
+      <ion-col size="12" size-md="6" class="img-section">
+        <ion-img [src]="book?.image" alt="Book Cover" class="book-image"></ion-img>
+      </ion-col>
+
+      <ion-col size="12" size-md="6" class="info-section">
+        <div class="content-box">
+          <h2 class="book-title">{{ book?.title }}</h2>
+          <p class="book-author">by {{ book?.author }}</p>
+          <p class="book-price">Price: ₹{{ book?.price }}</p>
+          <p class="book-rating">Rating: ⭐ {{ book?.rating }}/5</p>
+          <p class="book-description">{{ book?.longDescription }}</p>
+        </div>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+</ion-content>
