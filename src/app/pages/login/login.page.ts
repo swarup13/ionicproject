@@ -49,6 +49,8 @@ export class LoginPage implements OnInit {
   async login(form: any) {
     this.submitted = true;
 
+    console.log('i added for checking');
+    
     this.errorMessage = '';
     const user = this.username.trim();
     const pass = this.password.trim();
